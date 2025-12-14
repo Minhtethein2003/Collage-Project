@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drink Menu</title>
+    <link rel="stylesheet" href="drinks.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script
+      src="https://kit.fontawesome.com/f1a5bf635a.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="cart.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="header">
+          Myanmar Food<span style="font-size: 45px">&</span>Drinks
+        </h1>
+        <div class="nav">
+          <a class="navLink" href="index.html">Home</a>
+          <a class="navLink" href="traditionalfoods.html">Traditional Foods</a>
+          <a class="navLink" href="traditionaldesserts.html"
+            >Traditional Desserts</a
+          >
+          <a class="navLink" href="" style="color: #38bdf8">Drinks</a>
+
+          <a href="#">
+            <span class="icon-emoji shake" aria-hidden="true">🔔</span>
+          </a>
+
+          <!-- <a href="#">
+            <span class="icon-emoji" aria-hidden="true">📋</span>
+          </a> -->
+
+          <button class="btn cartbtn" id="cartbtn">
+            <i class="fa-solid fa-cart-shopping fa-xl"></i>
+            <div id="badge" class="cart-badge">0</div>
+          </button>
+          <div class="cart">
+            <h2>Your Cart</h2>
+            <div class="cart-items"></div>
+            <p class="total">Total</p>
+            <button class="checkout">Checkout</button>
+            <button class="close-cart">Close</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="drink-list">
+        <div class="drink-item card">
+          <img
+            class="thumb"
+            src="./photos/coffee.jpg"
+            width="250"
+            height="200"
+          />
+          <h2>Coffee</h2>
+          <p>650円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img class="thumb" src="./photos/tea.webp" width="250" height="200" />
+          <h2>Tea</h2>
+          <p>550円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img class="thumb" src="./photos/cola.jpg" width="250" height="200" />
+          <h2>Cola</h2>
+          <p>350円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img
+            class="thumb"
+            src="./photos/pepsi.jpg"
+            width="250"
+            height="200"
+          />
+          <h2>Pepsi</h2>
+          <p>300円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img
+            class="thumb"
+            src="./photos/beer.jpeg"
+            width="250"
+            height="200"
+          />
+          <h2>Asahi Beer</h2>
+          <p>600円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img
+            class="thumb"
+            src="./photos/premium_beer.jpg"
+            width="250"
+            height="200"
+          />
+          <h2>Sapporo</h2>
+          <p>500円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img
+            class="thumb"
+            src="./photos/sprite.webp"
+            width="250"
+            height="200"
+          />
+          <h2>Sprite</h2>
+          <p>450円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+        <div class="drink-item card">
+          <img class="thumb" src="./photos/soda.jpg" width="250" height="200" />
+          <h2>Highball</h2>
+          <p>400円</p>
+          <button class="order-button add-to-cart">Add to cart</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

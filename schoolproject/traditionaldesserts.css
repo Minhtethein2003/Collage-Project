@@ -1,0 +1,103 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  background-color: white;
+  color: #f1f5f9;
+  line-height: 1.8;
+}
+
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.header {
+  color: #772019;
+  font-size: 30;
+  font-weight: bold;
+  font-style: italic;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.site-header {
+  /* keep the header visible at the top when the page scrolls */
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: white; /* match page background so it doesn't look transparent */
+  z-index: 999; /* sit above the gallery/video */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #38bdf8;
+}
+.nav a {
+  margin-left: 14px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+}
+.nav a:hover {
+  color: #38bdf8;
+}
+
+/* Emoji and accessibility helpers */
+.icon-emoji {
+  font-size: 30px; /* make emoji match link size */
+  line-height: 1;
+  display: inline-block;
+}
+
+.dessert-item {
+  border: 2px solid #ff69b4;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  background-color: #fff0f5;
+}
+
+.dessertbtn {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #ff69b4;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+.dessertbtn:hover {
+  background-color: #ff1493;
+  cursor: pointer;
+}
+.dessert-item img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.dessert {
+  width: 100%;
+  text-align: center;
+  font-size: 1.2em;
+  color: #ff69b4;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #ffb6c1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}

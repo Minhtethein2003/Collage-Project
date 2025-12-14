@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="traditionalfoods.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script
+      src="https://kit.fontawesome.com/f1a5bf635a.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="cart.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="header">
+          Myanmar Food<span style="font-size: 45px">&</span>Drinks
+        </h1>
+        <nav class="nav">
+          <a class="navLink" href="index.html">Home</a>
+          <a class="navLink" href="" style="color: #38bdf8"
+            >Traditional Foods</a
+          >
+          <a class="navLink" href="traditionaldesserts.html"
+            >Traditional Desserts</a
+          >
+          <a class="navLink" href="drinks.html">Drinks</a>
+
+          <a href="#">
+            <span class="icon-emoji" aria-hidden="true">🔔</span>
+          </a>
+
+          <!-- <a href="#">
+            <span class="icon-emoji" aria-hidden="true">📋</span>
+          </a> -->
+
+          <button class="btn cartbtn" id="cartbtn">
+            <i class="fa-solid fa-cart-shopping fa-xl"></i>
+            <div id="badge" class="cart-badge">0</div>
+          </button>
+          <div class="cart">
+            <h2>Your Cart</h2>
+            <div class="cart-items"></div>
+            <p class="total">Total</p>
+            <button class="checkout">Checkout</button>
+            <button class="close-cart">Close</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <div class="gallery">
+      <div class="gallery-content card">
+        <img class="thumb" src="photos/monhinga.jpg" width="250" height="200" />
+        <h2>Mohinga</h2>
+        <p>890円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/shannoodle.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Shan Noodles</h2>
+        <p>950円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/tealeafsalad.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Tea Leaf Salad</h2>
+        <p>700円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/akyawsone.jpeg"
+          width="250"
+          height="200"
+        />
+        <h2>Myanmar Tempura</h2>
+        <p>1600円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/ownnonoodle.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Coconut Noodle</h2>
+        <p>800円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/pishurice.jpeg"
+          width="250"
+          height="200"
+        />
+        <h2>Pashu Rice</h2>
+        <p>1200円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/tealeafrice.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Tea Leaf Rice and Egg</h2>
+        <p>1100円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/friednoodle.webp"
+          width="250"
+          height="200"
+        />
+        <h2>Noodle Fried</h2>
+        <p>1300円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/friedrice.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Fried Rice</h2>
+        <p>1450円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/burmeseporkstick.webp"
+          width="250"
+          height="200"
+        />
+        <h2>Burmese Pork</h2>
+        <p>1800円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/nangyithoke.webp"
+          width="250"
+          height="200"
+        />
+        <h2>Nan gyi Thoke</h2>
+        <p>900円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/friedvegetable.webp"
+          width="250"
+          height="200"
+        />
+        <h2>Vegitable stir fry</h2>
+        <p>1300円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img
+          class="thumb"
+          src="photos/chickencurry.jpg"
+          width="250"
+          height="200"
+        />
+        <h2>Chicken Curry</h2>
+        <p>600円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img class="thumb" src="photos/rice.jpg" width="250" height="200" />
+        <h2>Rice</h2>
+        <p>300円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+      <div class="gallery-content card">
+        <img class="thumb" src="photos/bayakyaw.jpg" width="250" height="200" />
+        <h2>Bayar Kyaw</h2>
+        <p>500円</p>
+        <button class="order-button add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </body>
+</html>

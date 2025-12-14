@@ -1,0 +1,153 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  background-color: white;
+  color: #f1f5f9;
+  line-height: 1.8;
+}
+
+.drink-item {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 5px 3px 5px rgb(0, 0, 0, 0.1);
+}
+.drink-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+h1 {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  color: #333;
+}
+.header-list {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.list {
+  padding: 20px;
+  color: rgb(7, 4, 4);
+  font-style: italic;
+  font-size: 20px;
+  font-weight: bold;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.list:hover {
+  color: rgb(112, 54, 169);
+  font-weight: 500;
+}
+.list:active::after {
+  content: " ✓";
+  color: rgb(79, 237, 237);
+}
+
+/* clone image style while flying */
+.flying-img {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2000;
+  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 700ms ease;
+  will-change: transform, opacity;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.btn,
+.button {
+  background-color: #3498db;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.button:hover {
+  background-color: #2980b9;
+}
+
+.order-button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.order-button:hover {
+  background-color: #1d471d;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+.card h2 {
+  font-family: "Courier New", Courier, monospace;
+  color: #555;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+  text-align: center;
+  text-transform: capitalize;
+  height: 30px;
+}
+
+.drink-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card p {
+  font-size: 0.9em;
+  color: #666;
+  margin: 5px 0;
+  text-align: center;
+  height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: rgb(249, 133, 133);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 5px;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  padding: 8px 16px;
+}
+
+.dropdown-menu li a {
+  text-decoration: none;
+  color: black;
+  display: block;
+  font-weight: bold;
+}
+
+.dropdown-menu li a:hover {
+  background-color: rgb(245, 101, 101);
+  border-radius: 5px;
+}

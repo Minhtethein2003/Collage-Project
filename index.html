@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Taking Web</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script
+      src="https://kit.fontawesome.com/f1a5bf635a.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="cart.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="header">
+          Myanmar Food<span style="font-size: 45px">&</span>Drinks
+        </h1>
+        <nav class="nav">
+          <a class="navLink" href="" style="color: #38bdf8">Home</a>
+          <a class="navLink" href="traditionalfoods.html">Traditional Foods</a>
+          <a class="navLink" href="traditionaldesserts.html"
+            >Traditional Desserts</a
+          >
+          <a class="navLink" href="drinks.html">Drinks</a>
+          <a href="#">
+            <span class="icon-emoji" aria-hidden="true">🔔</span>
+          </a> school
+
+          <!-- <a href="#">
+                  <span class="icon-emoji" aria-hidden="true">📋</span>    
+              </a>        -->
+
+          <button class="btn cartbtn" id="cartbtn">
+            <i class="fa-solid fa-cart-shopping fa-xl"></i>
+            <div id="badge" class="cart-badge">0</div>
+          </button>
+          <div class="cart">
+            <h2>Your Cart</h2>
+            <div class="cart-items"></div>
+            <p class="total">Total</p>
+            <button class="checkout">Checkout</button>
+            <button class="close-cart">Close</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="homeform">
+      <div class="form">
+        <h2 class="welcome-text">
+          Welcome to <br /><i class="logo"
+            >Myanmar Foods<span style="font-size: 45px">&</span>Drink</i
+          >
+        </h2>
+        <p class="intro-text">
+          Explore our delicious traditional foods, desserts, and drinks!
+        </p>
+        <form method="post" action="drinks.html">
+          <table>
+            <tr>
+              <td><label>Table number :</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="tableno"
+                  class=""
+                  name="tableno"
+                  value=""
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label>Number of members :</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="peopleno"
+                  class=""
+                  name="peopleno"
+                  value=""
+                />
+              </td>
+            </tr>
+          </table>
+          <button class="startbtn" id="submitBtn" type="submit">
+            Start Order
+          </button>
+        </form>
+      </div>
+
+      <div>
+        <div class="paypad grid" id="paypad">
+          <button class="paypad-btn number" data-id="7">7</button>
+          <button class="paypad-btn number" data-id="8">8</button>
+          <button class="paypad-btn number" data-id="9">9</button>
+          <button class="paypad-btn number" data-id="4">4</button>
+          <button class="paypad-btn number" data-id="5">5</button>
+          <button class="paypad-btn number" data-id="6">6</button>
+          <button class="paypad-btn number" data-id="1">1</button>
+          <button class="paypad-btn number" data-id="2">2</button>
+          <button class="paypad-btn number" data-id="3">3</button>
+          <button class="paypad-btn number" data-id="0">0</button>
+          <button class="paypad-btn" data-id="back">Back</button>
+          <button class="paypad-btn" data-id="clear">Clear</button>
+          <button class="span3-col" data-id="close-form" id="close-form">
+            Close form
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="fullscreen-video">
+      <video autoplay muted loop>
+        <source src="photos/homeanimation.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

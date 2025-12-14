@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  line-height: 1.8;
+}
+
+.fullscreen-video video {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.homeform {
+  display: flex;
+  position: absolute;
+  top: 25%;
+  left: 23%;
+  z-index: 5;
+  text-align: center;
+}
+
+.form {
+  color: black;
+  border: 2px solid #3897d2ff;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.3;
+}
+h2 {
+  margin: 0;
+}
+
+.logo {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 32px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.intro-text {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 800;
+  margin: 0;
+}
+
+input {
+  padding: 10px;
+  outline: 1px solid #ccc;
+  border: none;
+}
+input:focus {
+  outline: 2px solid #3b82f6;
+  border-radius: 3px;
+}
+form {
+  text-align: left;
+  padding: 20px 15px 0 15px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.startbtn {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.startbtn:hover {
+  background-color: #2563eb;
+}
+
+.paypad {
+  margin: 10px 0 0 10px;
+  align-content: center;
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 65px);
+  grid-template-rows: repeat(5, 65px);
+}
+
+.paypad-btn {
+  font-size: 16px;
+  background-color: #aed5feff;
+  border: 1px solid #3897d2ff;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.span3-col {
+  font-size: 16px;
+  grid-column: span 3;
+  background-color: #fc2d2dff;
+  border: 2px solid #d41f1fff;
+  border-radius: 3px;
+  color: white;
+  cursor: pointer;
+}
+.span3-col:hover {
+  background-color: #ff4c4cff;
+}
+
+.paypad-btn.number {
+  font-size: 1.7rem;
+  background-color: #aed5feff;
+  border: 1px solid #3897d2ff;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.paypad-btn.number:hover,
+.paypad-btn:hover {
+  background-color: #63a9f3ff;
+}
